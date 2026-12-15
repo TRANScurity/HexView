@@ -1,5 +1,5 @@
-[!IMPORTANT] This repository has been archived and is no longer maintained.
-The source code remains available for reference purposes. No further updates, bug fixes, or support are planned.
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. The source code remains available for reference purposes. No further updates, bug fixes, or support are planned.
 
 # HexView Component for Vaadin 7
 
