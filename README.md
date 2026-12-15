@@ -1,3 +1,6 @@
+[!IMPORTANT] This repository has been archived and is no longer maintained.
+The source code remains available for reference purposes. No further updates, bug fixes, or support are planned.
+
 # HexView Component for Vaadin 7
 
 HexView represents a simple UI component for visualization of binary data in a Hex view with Vaadin Framwork. It provides lazy loading of the displayed data in order to save the client's resources.
